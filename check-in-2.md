@@ -119,7 +119,7 @@ Use the same splits, metrics, 5 seeds and bootstrap CIs. Additionally, I will ke
 ## AI Disclosure
 I used Claude in the following ways:
 - Debugging: Debugging code and making sure pytorch wasn't silently breaking in any of my code.
-- Title Names, Markdown Documentation, Spellchecking, and Checking Number Accuracy: Used it for Markdown formatting in check-in-2.md. Additionally, I used it for spellchecking and ensuring that all the numbers I wrote in the check in matched my outputs from neural_baseline.ipynb.
+- Title Names, Markdown Documentation, Spellchecking, and Checking Number Accuracy: Used it for Markdown formatting in check-in-2.md. Additionally, I used it for spellchecking and ensuring that all the numbers I wrote in the check in matched my outputs from `02_neural_baseline.ipynb`.
 
 ### References
 Yu, D., Liu, Z., & He, H. (2025). Same Company, Same Signal: The Role of Identity in Earnings Call Transcripts. *Findings of the Association for Computational Linguistics: ACL 2025.* https://aclanthology.org/2025.findings-acl.946/

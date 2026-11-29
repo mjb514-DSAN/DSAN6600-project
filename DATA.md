@@ -38,7 +38,7 @@ From the repository's `LICENSE-DATA`:
 ## How to Get the Data
 1. Download `DEC.json` and `Embeddings` folder from the Google Drive folder linked in the repo README
 2. Download `DEC.csv` from `SameCompanySameSignal/dataset/DEC.csv`
-3. Running `notebooks/EDA.ipynb` created the cleaned table `data/processed/dec_clean.csv`
+3. Running `notebooks/01_eda.ipynb` created the cleaned table `data/processed/dec_clean.csv`
 
 ## Label Definitions
 There are two volatility columns `lv{w}_future_{k}` and `lv{w}_past_{k}`. These are rolling log volatilities over a w day window of daily returns ending on day k.

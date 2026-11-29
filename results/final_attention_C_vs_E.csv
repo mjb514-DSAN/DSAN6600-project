@@ -1,0 +1,5 @@
+model,target,entropy (1=uniform),max weight,uniform weight,weight on Q&A,Q&A share of chunks
+C (MiniLM),raw vol,0.992,0.029,0.017,0.605,0.625
+C (MiniLM),surprise,0.973,0.042,0.017,0.595,0.625
+E (FinBERT),raw vol,0.982,0.033,0.017,0.698,0.625
+E (FinBERT),surprise,0.847,0.204,0.017,0.478,0.625

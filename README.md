@@ -16,13 +16,13 @@ Check in 2 found that the paper's single embedding per call couldn't predict pos
 
 ## Check in 1
 - Write up: [check-in-1.md](check-in-1.md)
-- Data Processing and EDA: [notebooks/EDA.ipynb](notebooks/EDA.ipynb)
+- Data Processing and EDA: [notebooks/01_eda.ipynb](notebooks/01_eda.ipynb)
 - Data Access: [DATA.md](DATA.md)
 - Progress Video: [Video](https://drive.google.com/file/d/1LsKrESfZDzSLU8VF6uK9L_SBvAyjoIJX/view?usp=sharing)
 
 ## Check in 2
 - Write up: [check-in-2.md](check-in-2.md)
-- Neural Baseline: [notebooks/neural_baseline.ipynb](notebooks/neural_baseline.ipynb)
+- Neural Baseline: [notebooks/02_neural_baseline.ipynb](notebooks/02_neural_baseline.ipynb)
 - Progress Video: [Video-2](https://drive.google.com/file/d/1QfGRn-6OetblQi3Bs6OCwqhlaY3ypqFJ/view?usp=sharing)
 
 ## Check in 3
@@ -32,8 +32,8 @@ Check in 2 found that the paper's single embedding per call couldn't predict pos
 
 ## Reproducing Results
 1. Download the data into `data/` following [DATA.md](DATA.md)
-2. Run `notebooks/EDA.ipynb` top to bottom
-3. Run `notebooks/neural_baseline.ipynb` top to bottom
+2. Run `notebooks/01_eda.ipynb` top to bottom
+3. Run `notebooks/02_neural_baseline.ipynb` top to bottom
 4. Run `03_attention_extension.ipymb` top to bottom
 
 ## Attribution
