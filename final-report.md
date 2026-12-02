@@ -184,7 +184,7 @@ Code:
 
 
 Writing:
-- Formatting tables in final report
+- Formatting tables in final report and check ins
 - Checking grammar and spelling
 - Shortening sentences which were too long or were difficult to read
-- Confirming that all of the numbers I wrote in the markdown accurately reflected my results
+- Confirming that all of the numbers I wrote in the report accurately reflected my results
